@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div id='section1' class='container text-center shadow mt-5 mb-5 pt-3 pb-4'>
+        <div class='row'>
+            <div class='col-12'>
+                <h1 style='font-family:Times Now Roman; font-weight:bold; text-decoration:underline'>Welcome to MathQuest</h1>
+            </div>
+            <div class='col-12'>
+                <p>Mathematics is the language of numbers, shapes, and logic that helps us understand patterns and relationships in the world around us. It plays a vital role in every scientific discovery and teaches us to think critically and solve problems. From shopping to construction, mathematics is used in our daily lives in countless ways. Fields such as engineering, data science, and finance rely heavily on it for progress and innovation. Great mathematicians like Aryabhata, Ramanujan, and Euclid have contributed immensely to its development. Mathematics not only improves our reasoning and analytical skills but also serves as the foundation of modern technology and artificial intelligence. Without mathematics, progress in science and society would be impossible.
+                    Select the level of difficulty and test yourself in the world of Mathematics.</p>
+            </div>
+            <div class='col-12'>
+                <button class='btn btn-primary shadow' onclick="display('sectionLevel')">DIFFICULTY LEVEL</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id='sectionLevel' class='container text-center mt-5 mb-5 shadow pt-5 pb-5'>
+        <div class='row'>
+            <div class='col-12'>
+                <p>The MathQuest has been divided into three parts depending on the level of difficulty. You can select the difficulty level at your own convenience.</p>
+            </div>
+            <div class='col-12 mb-4'>
+                <button class='btn btn-success shadow' onclick="display('sectionEasy')" id='easyButton'>Easy</button>
+            </div>
+            <div class='col-12 mb-4'>
+                <button class='btn btn-warning text-white shadow' onclick="display('sectionMedium')" id='mediumButton'>Medium</button>
+            </div>
+            <div class='col-12'>
+                <button class='btn btn-danger shadow' onclick="display('sectionHard')" id='hardButton'>Hard</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id='sectionEasy' class='mt-5 mb-5'>
+        <div class="text-center container shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <h1 class='main-heading'> — MathQuest — </h1>
+                    <p>Sharpen your minds with a math challenge</p>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/sum-of-two-numbers-img.png" class="image text-center" />
+                </div>
+            </div>
+        </div>
+        <div class="container bg-container pt-5 pb-5 shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <span class='only-bold'>ADDITION</span>
+                    <div class="text-center">
+                        <span id='firstNumberOneThree' class="number m-2"></span>
+                        <span class="operator m-1">+</span>
+                        <span id='secondNumberOneThree' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputOneThree' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>SUBTRACTION</span>
+                    <div class="text-center">
+                        <span id='firstNumberTwoThree' class="number m-2"></span>
+                        <span class="operator m-1">—</span>
+                        <span id='secondNumberTwoThree' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputTwoThree' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>MULTIPLICATION</span>
+                    <div class="text-center">
+                        <span id='firstNumberThreeThree' class="number m-2"></span>
+                        <span class="operator m-1">x</span>
+                        <span id='secondNumberThreeThree' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputThreeThree' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class="col-12 mt-4 mb-4 text-center">
+                    <button id="checkButtonThree" class="btn btn-primary mr-3 custom-button">
+                        Check
+                    </button>
+                    <button id="restartButtonThree" class="btn btn-primary custom-button">
+                        Restart
+                    </button>
+                </div>
+                <div class='col-12 text-center'>
+                    <p id='gameResultThree' class="game-result"></p>
+                </div>
+                <div class='col-12 text-left'>
+                    <button class='btn btn-primary ml-5' onclick="display('sectionLevel')">BACK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id='sectionMedium' class='mt-5 mb-5'>
+        <div class="text-center container shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <h1 class='main-heading'> — MathQuest — </h1>
+                    <p>Sharpen your minds with a math challenge</p>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/sum-of-two-numbers-img.png" class="image text-center" />
+                </div>
+            </div>
+        </div>
+        <div class="container bg-container pt-5 pb-5 shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <span class='only-bold'>ADDITION</span>
+                    <div class="text-center">
+                        <span id='firstNumberOneFive' class="number m-2"></span>
+                        <span class="operator m-1">+</span>
+                        <span id='secondNumberOneFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputOneFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>SUBTRACTION</span>
+                    <div class="text-center">
+                        <span id='firstNumberTwoFive' class="number m-2"></span>
+                        <span class="operator m-1">—</span>
+                        <span id='secondNumberTwoFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputTwoFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>MULTIPLICATION</span>
+                    <div class="text-center">
+                        <span id='firstNumberThreeFive' class="number m-2"></span>
+                        <span class="operator m-1">x</span>
+                        <span id='secondNumberThreeFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputThreeFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>DIVISION</span>
+                    <div class="text-center">
+                        <span id='firstNumberFourFive' class="number m-2"></span>
+                        <span class="operator m-1">/</span>
+                        <span id='secondNumberFourFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputFourFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>FLOOR DIVISION</span>
+                    <div class="text-center">
+                        <span id='firstNumberFiveFive' class="number m-2"></span>
+                        <span class="operator m-1">//</span>
+                        <span id='secondNumberFiveFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputFiveFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class="col-12 mt-4 mb-4 text-center">
+                    <button id="checkButtonFive" class="btn btn-primary mr-3 custom-button">
+                        Check
+                    </button>
+                    <button id="restartButtonFive" class="btn btn-primary custom-button">
+                        Restart
+                    </button>
+                </div>
+                <div class='col-12 text-center'>
+                    <p id='gameResultFive' class="game-result"></p>
+                </div>
+                <div class='col-12 text-left'>
+                    <button class='btn btn-primary ml-5' onclick="display('sectionLevel')">BACK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div id='sectionHard' class='mt-5 mb-5'>
+        <div class="text-center container shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <h1 class='main-heading'> — MathQuest — </h1>
+                    <p>Sharpen your minds with a math challenge</p>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/sum-of-two-numbers-img.png" class="image text-center" />
+                </div>
+            </div>
+        </div>
+        <div class="container bg-container pt-5 pb-5 shadow">
+            <div class='row'>
+                <div class='col-12'>
+                    <span class='only-bold'>ADDITION</span>
+                    <div class="text-center">
+                        <span id='firstNumberOne' class="number m-2"></span>
+                        <span class="operator m-1">+</span>
+                        <span id='secondNumberOne' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputOne' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>SUBTRACTION</span>
+                    <div class="text-center">
+                        <span id='firstNumberTwo' class="number m-2"></span>
+                        <span class="operator m-1">—</span>
+                        <span id='secondNumberTwo' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputTwo' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>MULTIPLICATION</span>
+                    <div class="text-center">
+                        <span id='firstNumberThree' class="number m-2"></span>
+                        <span class="operator m-1">x</span>
+                        <span id='secondNumberThree' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputThree' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>DIVISION</span>
+                    <div class="text-center">
+                        <span id='firstNumberFour' class="number m-2"></span>
+                        <span class="operator m-1">/</span>
+                        <span id='secondNumberFour' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputFour' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>FLOOR DIVISION</span>
+                    <div class="text-center">
+                        <span id='firstNumberFive' class="number m-2"></span>
+                        <span class="operator m-1">//</span>
+                        <span id='secondNumberFive' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputFive' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>MODULUS</span>
+                    <div class="text-center">
+                        <span id='firstNumberSix' class="number m-2"></span>
+                        <span class="operator m-1">%</span>
+                        <span id='secondNumberSix' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputSix' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class='col-12'>
+                    <span class='only-bold'>EXPONENTIATION</span>
+                    <div class="text-center">
+                        <span id='firstNumberSeven' class="number m-2"></span>
+                        <span class="operator m-1">**</span>
+                        <span id='secondNumberSeven' class="number m-2"></span>
+                        <span class="operator m-1">=</span>
+                        <input id='userInputSeven' class="user-input" type="text" />
+                    </div>
+                </div>
+
+                <div class="col-12 mt-4 mb-4 text-center">
+                    <button id="checkButton" class="btn btn-primary mr-3 custom-button">
+                        Check
+                    </button>
+                    <button id="restartButton" class="btn btn-primary custom-button">
+                        Restart
+                    </button>
+                </div>
+                <div class='col-12 text-center'>
+                    <p id='gameResult' class="game-result"></p>
+                </div>
+                <div class='col-12 text-left'>
+                    <button class='btn btn-primary ml-5' onclick="display('sectionLevel')">BACK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
